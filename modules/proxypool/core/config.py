@@ -54,6 +54,7 @@ class ValidatorConfig:
         "https://api.ipify.org",
         "https://ipinfo.io/json",
         "https://ipwho.is/",
+        "https://api.ip2location.io/",
         "https://www.cloudflare.com/cdn-cgi/trace",
     ])
 
